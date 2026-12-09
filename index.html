@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Оставить отзыв</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Оставить отзыв</h1>
+    <p class="subtitle">Ваше мнение важно для нас</p>
+
+    <form id="reviewForm" novalidate>
+      <div class="field">
+        <label for="name">ФИО / Никнейм</label>
+        <input type="text" id="name" name="name" placeholder="Иван Иванов">
+        <span class="error" id="err-name"></span>
+      </div>
+
+      <div class="field">
+        <label for="date">Дата</label>
+        <input type="date" id="date" name="date">
+        <span class="error" id="err-date"></span>
+      </div>
+
+      <div class="field">
+        <label for="category">Категория</label>
+        <select id="category" name="category">
+          <option value="">— выберите категорию —</option>
+          <option value="Сервис">Сервис</option>
+          <option value="Качество товара">Качество товара</option>
+          <option value="Скорость работы">Скорость работы</option>
+          <option value="ИТ-поддержка">ИТ-поддержка</option>
+        </select>
+        <span class="error" id="err-category"></span>
+      </div>
+
+      <div class="field">
+        <label for="text">Текст отзыва</label>
+        <textarea id="text" name="text" rows="4" placeholder="Расскажите о вашем опыте..."></textarea>
+        <span class="error" id="err-text"></span>
+      </div>
+
+      <div class="field">
+        <label>Оценка</label>
+        <div class="stars" id="stars">
+          <span data-value="1">★</span>
+          <span data-value="2">★</span>
+          <span data-value="3">★</span>
+          <span data-value="4">★</span>
+          <span data-value="5">★</span>
+        </div>
+        <input type="hidden" id="rating" name="rating" value="0">
+        <span class="error" id="err-rating"></span>
+      </div>
+
+      <button type="submit" class="btn">Отправить отзыв</button>
+      <p class="success" id="successMsg"></p>
+    </form>
+
+    <p class="admin-link"><a href="admin.html">Вход для администратора →</a></p>
+  </main>
+
+  <script src="js/validation.js"></script>
+</body>
+</html>

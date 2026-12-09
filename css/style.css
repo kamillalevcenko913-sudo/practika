@@ -1,0 +1,87 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+  padding: 40px 16px;
+}
+
+.container {
+  max-width: 560px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 32px;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+h1 { font-size: 24px; margin-bottom: 4px; }
+.subtitle { color: #777; margin-bottom: 24px; font-size: 14px; }
+
+.field { margin-bottom: 18px; }
+.field label { display: block; font-weight: 600; margin-bottom: 6px; font-size: 14px; }
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+}
+.field input:focus,
+.field select:focus,
+.field textarea:focus { outline: none; border-color: #3b82f6; }
+
+.error { color: #dc2626; font-size: 12px; display: block; margin-top: 4px; min-height: 14px; }
+.success { color: #16a34a; font-size: 14px; margin-top: 12px; text-align: center; }
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn:hover { background: #1d4ed8; }
+
+/* Звёзды */
+.stars { font-size: 32px; cursor: pointer; user-select: none; line-height: 1; }
+.stars span { color: #ccc; transition: color 0.15s; }
+.stars span.active { color: #f59e0b; }
+
+.admin-link { text-align: center; margin-top: 20px; font-size: 14px; }
+.admin-link a { color: #2563eb; text-decoration: none; }
+
+/* Админ-панель */
+.wide { max-width: 900px; }
+.filters { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
+.filters select { padding: 8px 10px; border: 1px solid #ccc; border-radius: 6px; }
+
+.stats { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
+.stat-card {
+  flex: 1; min-width: 160px;
+  background: #f1f5f9; padding: 14px 16px; border-radius: 8px;
+}
+.stat-card .label { font-size: 12px; color: #64748b; }
+.stat-card .value { font-size: 22px; font-weight: 700; margin-top: 4px; }
+
+.review-card {
+  border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px 16px; margin-bottom: 12px;
+}
+.review-card.critical { border-color: #fca5a5; background: #fef2f2; }
+.review-card .head { display: flex; justify-content: space-between; margin-bottom: 6px; }
+.review-card .name { font-weight: 600; }
+.review-card .meta { font-size: 12px; color: #64748b; }
+.review-card .rating { color: #f59e0b; font-size: 16px; }
+.review-card .text { font-size: 14px; margin-top: 6px; }
+.review-card .cat { display: inline-block; background: #e0e7ff; color: #3730a3; font-size: 11px; padding: 2px 8px; border-radius: 10px; margin-top: 8px; }
+
+.hidden { display: none; }

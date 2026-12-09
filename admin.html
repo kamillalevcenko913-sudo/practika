@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Админ-панель</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container wide">
+    <!-- Экран входа -->
+    <div id="loginScreen">
+      <h1>Вход для администратора</h1>
+      <p class="subtitle">Введите пароль для доступа к аналитике</p>
+      <div class="field">
+        <label for="password">Пароль</label>
+        <input type="password" id="password" placeholder="••••••••">
+        <span class="error" id="err-password"></span>
+      </div>
+      <button class="btn" id="loginBtn">Войти</button>
+      <p class="admin-link"><a href="index.html">← Вернуться к форме отзыва</a></p>
+    </div>
+
+    <!-- Панель -->
+    <div id="adminPanel" class="hidden">
+      <h1>Аналитика отзывов</h1>
+
+      <div class="stats">
+        <div class="stat-card">
+          <div class="label">Всего отзывов</div>
+          <div class="value" id="totalCount">0</div>
+        </div>
+        <div class="stat-card">
+          <div class="label">Средняя оценка</div>
+          <div class="value" id="avgRating">—</div>
+        </div>
+        <div class="stat-card">
+          <div class="label">Критических (1–2)</div>
+          <div class="value" id="criticalCount">0</div>
+        </div>
+      </div>
+
+      <div id="categoryStats" class="stats"></div>
+
+      <div class="filters">
+        <select id="filterRating">
+          <option value="">Все оценки</option>
+          <option value="1">1 ★</option>
+          <option value="2">2 ★</option>
+          <option value="3">3 ★</option>
+          <option value="4">4 ★</option>
+          <option value="5">5 ★</option>
+        </select>
+        <select id="filterCategory">
+          <option value="">Все категории</option>
+          <option value="Сервис">Сервис</option>
+          <option value="Качество товара">Качество товара</option>
+          <option value="Скорость работы">Скорость работы</option>
+          <option value="ИТ-поддержка">ИТ-поддержка</option>
+        </select>
+      </div>
+
+      <h2 style="font-size:18px;margin-bottom:12px;">Критические отзывы</h2>
+      <div id="criticalList"></div>
+
+      <h2 style="font-size:18px;margin:20px 0 12px;">Все отзывы</h2>
+      <div id="reviewsList"></div>
+
+      <p class="admin-link" style="margin-top:24px;">
+        <a href="index.html">← К форме отзыва</a>
+      </p>
+    </div>
+  </main>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
